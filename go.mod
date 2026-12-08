@@ -8,7 +8,7 @@ require (
 	github.com/capitalone/fpe v1.2.1
 	github.com/cloudflare/circl v1.6.5
 	github.com/tink-crypto/tink-go/v2 v2.9.0
-	golang.org/x/crypto v0.59.0
+	golang.org/x/crypto v0.60.0
 )
 
 require (
