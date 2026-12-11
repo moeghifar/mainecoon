@@ -17,7 +17,7 @@ jobs:
       - uses: actions/checkout@v7
       - uses: actions/setup-go@v7
         with:
-          go-version: "1.27.x" # latest patch: govulncheck flags 1.27.0 stdlib advisories
+          go-version-file: go.mod # go 1.27.5: earlier patches have stdlib advisories
       - run: go mod verify
       - run: go vet ./...
       - run: go test -race ./...
